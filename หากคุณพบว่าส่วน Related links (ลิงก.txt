@@ -1,0 +1,40 @@
+หากคุณพบว่าส่วน Related links (ลิงก์ที่เกี่ยวข้อง) ไม่แสดงในหน้า About (เกี่ยวกับ) ของ Windows 11 (ในภาพคือเวอร์ชัน 25H2) สาเหตุอาจเกิดได้จากหลายปัจจัยตั้งแต่บั๊กของระบบไปจนถึงการตั้งค่าความปลอดภัยครับ
+
+🛠️ วิธีแก้ไขหาก Related links หายไป
+หากเมนูเหล่านี้หายไป คุณสามารถใช้วิธีสำรองหรือวิธีแก้ไขดังนี้ครับ:
+
+1. ใช้คำสั่ง "Run" เพื่อเปิดโดยตรง (วิธีที่เร็วที่สุด) คุณสามารถเข้าถึงเมนูต่างๆ ใน Related links ได้ด้วยการกด     ปุ่ม Windows + R บนคีย์บอร์ด แล้วพิมพ์คำสั่งเหล่านี้:
+
+	- Advanced system settings: พิมพ์ SystemPropertiesAdvanced แล้วกด Enter
+
+	- System protection (System Restore): พิมพ์ sysdm.cpl แล้วกด Enter (ไปที่แถบ 	  System Protection)
+
+	- Domain or workgroup: พิมพ์ sysdm.cpl แล้วกด Enter (จะอยู่ที่แถบ Computer Name)
+
+2. รีสตาร์ท Windows Explorer บางครั้ง UI ของหน้า Settings อาจจะค้างหรือโหลดไม่ครบ ให้ลองรีสตาร์ท 	Explorer:
+
+	- กด Ctrl + Shift + Esc เพื่อเปิด Task Manager
+
+	- หา Windows Explorer คลิกขวาแล้วเลือก Restart
+
+3. ซ่อมแซมแอป Settings
+
+	- ไปที่ Settings > Apps > Installed Apps
+
+	- หาแอป Settings คลิกจุดสามจุดแล้วเลือก Advanced options
+
+	- เลือก Repair หรือ Reset เพื่อล้างค่าที่อาจผิดปกติ
+
+4. ตรวจสอบไฟล์ระบบ (SFC Scan) หากไฟล์ระบบเสียหายอาจทำให้เมนูแสดงผลไม่ครบ ให้เปิด Terminal (Admin) แล้วพิมพ์: sfc /scannow
+
+
+
+สาเหตุ                   รายละเอียด
+
+Windows Bugs           ในเวอร์ชันใหม่ๆ (เช่น 25H2) อาจมีบั๊กที่ทำให้การแสดงผล UI ผิดพลาดเป็นบางครั้ง
+
+Group Policy/Registry  หากเป็นเครื่องของบริษัทหรือโรงเรียน IT Admin อาจตั้งค่าเพื่อซ่อนเมนูขั้นสูงเหล่านี้ไว้ SettingsPageVisibility
+ 
+System Corruption 	      ไฟล์ที่เกี่ยวข้องกับการทำงานของหน้า Settings เสียหายจากการปิดเครื่องไม่สมบูรณ์หรือไวรัส
+
+UI Updates	              "ในบาง Build ของ Windows Preview, Microsoft อาจทดลองย้ายตำแหน่งเมนูเหล่านี้ไปไว้ที่อื่น"
